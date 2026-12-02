@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F8FA"
+    android:orientation="vertical"
+    android:padding="18dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Radio IL"
+        android:textColor="#173042"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:gravity="end" />
+
+    <TextView
+        android:id="@+id/nowPlaying"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="בחר תחנה כדי להתחיל להאזין"
+        android:textColor="#667784"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:paddingTop="6dp"
+        android:paddingBottom="14dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/stationList"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:paddingBottom="12dp" />
+
+    <Button
+        android:id="@+id/addStation"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="＋  הוספת תחנה"
+        android:textAllCaps="false"
+        android:textSize="16sp" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="לחיצה ארוכה על תחנה לעריכה או להסרה · גרור את הידית לשינוי הסדר"
+        android:textColor="#89959D"
+        android:textSize="11sp"
+        android:gravity="center"
+        android:paddingTop="10dp" />
+</LinearLayout>
